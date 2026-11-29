@@ -939,7 +939,7 @@
 		"overrideStats": true,
 		"occursOn": ["Ocean"],
 		"uniques": ["Must be adjacent to [1] to [3] [Coast] tiles",
-			"Occurs on latitudes from [80] to [95] percent of distance equator to pole",
+			"Occurs on latitudes from [75] to [95] percent of distance equator to pole",
 			"Occurs in groups of [1] to [3] tiles",
 			"Neighboring tiles will convert to [Coast] <in tiles without [Wrangel Island]>"],
 		"turnsInto": "Tundra",
@@ -1148,6 +1148,24 @@
 		"impassable": true,
 		"unbuildable": true,
 		"weight": 10
+	},
+	{
+		"name": "Kelimutu",
+		"type": "NaturalWonder",
+		"production": 2,
+		"happiness": 4,
+		"occursOn": ["Grassland"],
+		"uniques": ["Must be adjacent to [2] to [4] [Land] tiles",
+			"Occurs on latitudes from [0] to [25] percent of distance equator to pole",
+			"Must not be on [1] largest landmasses"],
+		"turnsInto": "Grassland",
+		"impassable": true,
+		"unbuildable": true,
+		"weight": 10,
+		"civilopediaText": [
+			{"text": "Kelimutu is a volcano close to the small town of Moni in central Flores island in Indonesia. It is around 50 km (31 mi) to the east of Ende, Indonesia, the capital of Ende regency in East Nusa Tenggara province. It has three volcanic crater lakes that differ in color."},
+			{"text": "Tiwu Ata Mbupu, on the western side of the island is blue in color while Tiwu Nua Muri Kooh Tai and Tiwu Ata Polo are usually colors of green and red. These lakes shift color due to changes that occur within the geology and chemistry of the volcano."}
+]
 	},
 	{
 		"name": "Mauna Kea",
