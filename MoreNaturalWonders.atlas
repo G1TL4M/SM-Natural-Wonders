@@ -255,3 +255,10 @@ TileSets/FantasyHex/Tiles/Mapu'a Vaea Blowholes
   orig: 32, 32
   offset: 0, 0
   index: -1
+TileSets/FantasyHex/Tiles/Kelimutu
+  rotate: false
+  xy: 244, 124
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
