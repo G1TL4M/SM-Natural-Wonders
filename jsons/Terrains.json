@@ -49,7 +49,9 @@
             "Considered [Food] when determining start locations <in [Hybrid] Regions>",
             "Every [33] tiles with this terrain will receive a major deposit of a strategic resource.",
 			"[+1 Culture] <for every adjacent [Giant's Causeway]>",
-			"[+1 Culture] <for every adjacent [Mapu'a Vaea Blowholes]>"]
+			"[+1 Culture] <for every adjacent [Mapu'a Vaea Blowholes]>",
+			"[+1 Culture] <for every adjacent [Matterhorn]>",
+			"[+1 Food] <for every adjacent [Mount Kilimanjaro]>"]
     },
 	{
 		"name": "Plains",
@@ -80,6 +82,8 @@
             "Every [33] tiles with this terrain will receive a major deposit of a strategic resource.",
 			"[+1 Culture] <for every adjacent [Giant's Causeway]>",
 			"[+1 Culture] <for every adjacent [Mapu'a Vaea Blowholes]>",
+			"[+1 Culture] <for every adjacent [Matterhorn]>",
+			"[+1 Food] <for every adjacent [Mount Kilimanjaro]>",
 			"[+1 Faith] <for every adjacent [Uluru]>"]
 	},
 	{
@@ -100,7 +104,9 @@
             "Becomes [Plains] when adjacent to [River]",
             "Every [16] tiles with this terrain will receive a major deposit of a strategic resource.",
 			"[+1 Culture] <for every adjacent [Giant's Causeway]>",
-			"[+1 Culture] <for every adjacent [Mapu'a Vaea Blowholes]>"]
+			"[+1 Culture] <for every adjacent [Mapu'a Vaea Blowholes]>",
+			"[+1 Culture] <for every adjacent [Matterhorn]>",
+			"[+1 Food] <for every adjacent [Mount Kilimanjaro]>"]
 	},
 	{
 		"name": "Desert",
@@ -119,6 +125,8 @@
             "Every [13] tiles with this terrain will receive a major deposit of a strategic resource.",
 			"[+1 Culture] <for every adjacent [Giant's Causeway]>",
 			"[+1 Culture] <for every adjacent [Mapu'a Vaea Blowholes]>",
+			"[+1 Culture] <for every adjacent [Matterhorn]>",
+			"[+1 Food] <for every adjacent [Mount Kilimanjaro]>",
 			"[+1 Faith] <for every adjacent [Uluru]>"]
 	},
 	{
@@ -153,6 +161,8 @@
             "Considered [Undesirable] when determining start locations",
 			"[+1 Culture] <for every adjacent [Giant's Causeway]>",
 			"[+1 Culture] <for every adjacent [Mapu'a Vaea Blowholes]>",
+			"[+1 Culture] <for every adjacent [Matterhorn]>",
+			"[+1 Food] <for every adjacent [Mount Kilimanjaro]>",
 			"[+1 Culture] <for every adjacent [Zhangjiajie]>"]
 	},
 	{
@@ -172,7 +182,9 @@
             "Every [17] tiles with this terrain will receive a major deposit of a strategic resource.",
             "Never receives any resources <in [Hill] tiles>",
 			"[+1 Culture] <for every adjacent [Giant's Causeway]>",
-			"[+1 Culture] <for every adjacent [Mapu'a Vaea Blowholes]>"]
+			"[+1 Culture] <for every adjacent [Mapu'a Vaea Blowholes]>",
+			"[+1 Culture] <for every adjacent [Matterhorn]>",
+			"[+1 Food] <for every adjacent [Mount Kilimanjaro]>"]
 	},
 	{
 		"name": "Volcano",
@@ -188,6 +200,8 @@
             "Considered [Undesirable] when determining start locations",
 			"[+1 Culture] <for every adjacent [Giant's Causeway]>",
 			"[+1 Culture] <for every adjacent [Mapu'a Vaea Blowholes]>",
+			"[+1 Culture] <for every adjacent [Matterhorn]>",
+			"[+1 Food] <for every adjacent [Mount Kilimanjaro]>",
 			"[+1 Culture] <for every adjacent [Zhangjiajie]>"]
 		"civilopediaText": [
 			{"text": "This was taken directly from YARM."}
@@ -1186,10 +1200,26 @@
 		"weight": 10,
 		"civilopediaText": [
 			{"text": "Kelimutu is a volcano close to the small town of Moni in central Flores island in Indonesia. It is around 50 km (31 mi) to the east of Ende, Indonesia, the capital of Ende regency in East Nusa Tenggara province. It has three volcanic crater lakes that differ in color."},
-			{"text": "Tiwu Ata Mbupu, on the western side of the island is blue in color while Tiwu Nua Muri Kooh Tai and Tiwu Ata Polo are usually colors of green and red. These lakes shift color due to changes that occur within the geology and chemistry of the volcano."}
-]
+			{"text": "Tiwu Ata Mbupu, on the western side of the island is blue in color while Tiwu Nua Muri Kooh Tai and Tiwu Ata Polo are usually colors of green and red. These lakes shift color due to changes that occur within the geology and chemistry of the volcano."}]
 	},
 	{
+		"name": "Matterhorn",
+		"type": "NaturalWonder",
+		"culture": 2,
+		"overrideStats": true,
+		"occursOn": ["Plains","Grassland","Mountain"],
+		"turnsInto": "Mountain",
+		"impassable": true,
+		"unbuildable": true,
+		"uniques": ["Must be adjacent to [0] [Coast] tiles",
+			"Must be adjacent to [3] to [6] [Hill] tiles",
+			"Must be adjacent to [0] to [3] [Mountain] tiles",
+			"Grants [Altitude Training] ([double movement and +10% Strength in hills]) to adjacent [Land] units for the rest of the game"],
+		"weight": 10,
+	},
+	{
+		// These have no sprites, so they all have typos so they never spawn
+	
 		"name": "Mauna Kea",
 		"type": "NaturalWonder",
 		"overrideStats": true,
