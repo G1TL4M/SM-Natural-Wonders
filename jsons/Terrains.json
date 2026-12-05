@@ -1212,10 +1212,46 @@
 		"impassable": true,
 		"unbuildable": true,
 		"uniques": ["Must be adjacent to [0] [Coast] tiles",
-			"Must be adjacent to [3] to [6] [Hill] tiles",
-			"Must be adjacent to [0] to [3] [Mountain] tiles",
+			"Must be adjacent to [2] to [6] [Hill] tiles",
+			"Must be adjacent to [2] to [4] [Mountain] tiles",
 			"Grants [Altitude Training] ([double movement and +10% Strength in hills]) to adjacent [Land] units for the rest of the game"],
 		"weight": 10,
+	},
+	{
+		"name": "Galapagos Islands",
+		"type": "NaturalWonder",
+		"science": 3,
+		"happiness": 2,
+		"overrideStats": true,
+		"occursOn": ["Ocean"],
+		"uniques": ["Must be adjacent to [1] to [2] [Coast] tiles",
+			"Occurs on latitudes from [0] to [10] percent of distance equator to pole",
+			"Occurs in groups of [2] to [2] tiles",
+			"Neighboring tiles will convert to [Coast] <in tiles without [Galapagos Islands]>"],
+		"turnsInto": "Coast",
+		"impassable": true,
+		"unbuildable": true,
+		"weight": 10,
+		"civilopediaText": [
+			{"text": "The Galápagos Islands (Spanish: Islas Galápagos) are an archipelago of volcanic islands in the Eastern Pacific, located around the equator, 485 nautical miles (898 km; 558 mi) west of the mainland of South America. They form the Galápagos Province of the Republic of Ecuador, with a population of slightly over 33,000 in 2020. The province is divided into the cantons of San Cristóbal, Santa Cruz, and Isabela, the three most populated islands in the chain."},
+			{"text": "The Galápagos are famous for their large number of endemic species, which were studied by Charles Darwin in the 1830s and inspired his theory of evolution by means of natural selection. All of these islands are protected as part of Ecuador's Galápagos National Park and Marine Reserve."}
+	},
+	{
+		"name": "Pamukkale",
+		"type": "NaturalWonder",
+		"culture": 2,
+		"happiness": 2,
+		"food": 1,
+		"overrideStats": true,
+		"occursOn": ["Plains","Grassland","Desert"],
+		"turnsInto": "Grassland",
+		"impassable": true,
+		"unbuildable": true,
+		"uniques": ["Fresh water",
+			"Must be adjacent to [0] [Coast] tiles",
+			"Must be adjacent to [2] to [4] [Hill] tiles",
+			"Must be adjacent to [0] to [1] [Mountain] tiles"],
+		"weight": 10
 	},
 	{
 		// These have no sprites, so they all have typos so they never spawn
@@ -1243,25 +1279,6 @@
 		"civilopediaText": [
 			{"text": "The Mountains of the Moon (Latin: Montes Lunae; Arabic: جبال القمر, Jibālu al-Qamar or Jibbel el Kumri) are a legendary mountain or mountain range in east Africa at the source of the Nile River."},
 			{"text": "Various identifications have been made in modern times, the Rwenzori Mountains of Uganda and the Democratic Republic of the Congo being the most celebrated."}
-		]
-	},
-	{
-		"name": "Galapagos Islands",
-		"type": "NaturalWonder",
-		"science": 3,
-		"happiness": 2,
-		"overrideStats": true,
-		"occoursOn": ["Ocean"],
-		"uniques": ["Must be adjacent to [1] to [2] [Coast] tiles",
-			"Occurs on latitudes from [0] to [10] percent of distance equator to pole",
-			"Occurs in groups of [1] to [3] tiles",
-			"Neighboring tiles will convert to [Coast] <in tiles without [Galapagos Islands]>"],
-		"turnsInto": "Grassland",
-		"unbuildable": true,
-		"weight": 10,
-		"civilopediaText": [
-			{"text": "The Galápagos Islands (Spanish: Islas Galápagos) are an archipelago of volcanic islands in the Eastern Pacific, located around the equator, 485 nautical miles (898 km; 558 mi) west of the mainland of South America. They form the Galápagos Province of the Republic of Ecuador, with a population of slightly over 33,000 in 2020. The province is divided into the cantons of San Cristóbal, Santa Cruz, and Isabela, the three most populated islands in the chain."},
-			{"text": "The Galápagos are famous for their large number of endemic species, which were studied by Charles Darwin in the 1830s and inspired his theory of evolution by means of natural selection. All of these islands are protected as part of Ecuador's Galápagos National Park and Marine Reserve."}
 		]
 	},
 	{
