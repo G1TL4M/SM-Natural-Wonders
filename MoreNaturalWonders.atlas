@@ -269,3 +269,17 @@ TileSets/FantasyHex/Tiles/Matterhorn
   orig: 32, 36
   offset: 0, 0
   index: -1
+TileSets/FantasyHex/Tiles/Galapagos Islands
+  rotate: false
+  xy: 324, 124
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Pamukkale
+  rotate: false
+  xy: 364, 124
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
