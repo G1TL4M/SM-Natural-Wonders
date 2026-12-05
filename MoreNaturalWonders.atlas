@@ -262,3 +262,10 @@ TileSets/FantasyHex/Tiles/Kelimutu
   orig: 32, 32
   offset: 0, 0
   index: -1
+TileSets/FantasyHex/Tiles/Matterhorn
+  rotate: false
+  xy: 284, 120
+  size: 32, 36
+  orig: 32, 36
+  offset: 0, 0
+  index: -1
