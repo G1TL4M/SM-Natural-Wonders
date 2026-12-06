@@ -1,5 +1,5 @@
 MoreNaturalWonders.png
-size: 400, 160
+size: 400, 200
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
 repeat: none
@@ -46,6 +46,13 @@ TileSets/FantasyHex/Tiles/Darian Gap
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Pantanal
+  rotate: false
+  xy: 244, 4
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Kakadu
   rotate: false
   xy: 244, 4
   size: 32, 32
@@ -279,6 +286,13 @@ TileSets/FantasyHex/Tiles/Galapagos Islands
 TileSets/FantasyHex/Tiles/Pamukkale
   rotate: false
   xy: 364, 124
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Seongsan Ilchulbong
+  rotate: false
+  xy: 4, 164
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
