@@ -1281,7 +1281,7 @@
 		"movementCost": 3,
 		"defenceBonus": -0.15,
 		"overrideStats": true,
-		"occursOn": ["Grassland"],
+		"occoursOn": ["Grassland"],
 		"uniques": ["Fresh water",
 			"Must be adjacent to [1] to [6] [Grassland] tiles",
 			"Must be adjacent to [0] [Desert] tiles",
