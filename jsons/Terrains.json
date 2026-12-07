@@ -1313,7 +1313,7 @@
 		"weight": 10
 	},
 	{
-		"name": "Torres del Paine",
+		"name": "Torres Del Paine",
 		"type": "NaturalWonder",
 		"occursOn": ["Mountain"],
 		"food": 1,
