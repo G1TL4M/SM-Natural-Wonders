@@ -52,13 +52,6 @@ TileSets/FantasyHex/Tiles/Pantanal
   orig: 32, 32
   offset: 0, 0
   index: -1
-TileSets/FantasyHex/Tiles/Kakadu
-  rotate: false
-  xy: 244, 4
-  size: 32, 32
-  orig: 32, 32
-  offset: 0, 0
-  index: -1
 TileSets/FantasyHex/Tiles/Mount Kilimanjaro
   rotate: false
   xy: 284, 4
@@ -290,9 +283,30 @@ TileSets/FantasyHex/Tiles/Pamukkale
   orig: 32, 32
   offset: 0, 0
   index: -1
+TileSets/FantasyHex/Tiles/Kakadu
+  rotate: false
+  xy: 244, 4
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
 TileSets/FantasyHex/Tiles/Seongsan Ilchulbong
   rotate: false
-  xy: 4, 164
+  xy: 44, 164
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Mount Vesuvius
+  rotate: false
+  xy: 84, 164
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Valley Of Geysers
+  rotate: false
+  xy: 124, 164
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
