@@ -22,7 +22,9 @@
             "Coastal Water",
 			"[+2 Science] <for every adjacent [Galapagos Islands]>",
 			"[+1 Culture] <for every adjacent [Giant's Causeway]>",
-			"[+2 Science] <for every adjacent [Mariana Trench]>"]
+			"[+2 Science] <for every adjacent [Mariana Trench]>",
+			"[+1 Production] <for every adjacent [Mount Kineo]>",
+			"[+1 Production] <for every adjacent [Mount Vesuvius]>"]
 	},
 	{
 		"name": "Grassland",
@@ -51,7 +53,9 @@
 			"[+1 Culture] <for every adjacent [Giant's Causeway]>",
 			"[+1 Culture] <for every adjacent [Mapu'a Vaea Blowholes]>",
 			"[+1 Culture] <for every adjacent [Matterhorn]>",
-			"[+1 Food] <for every adjacent [Mount Kilimanjaro]>"]
+			"[+1 Food] <for every adjacent [Mount Kilimanjaro]>",
+			"[+1 Production] <for every adjacent [Mount Kineo]>",
+			"[+1 Production] <for every adjacent [Mount Vesuvius]>"]
     },
 	{
 		"name": "Plains",
@@ -84,6 +88,8 @@
 			"[+1 Culture] <for every adjacent [Mapu'a Vaea Blowholes]>",
 			"[+1 Culture] <for every adjacent [Matterhorn]>",
 			"[+1 Food] <for every adjacent [Mount Kilimanjaro]>",
+			"[+1 Production] <for every adjacent [Mount Kineo]>",
+			"[+1 Production] <for every adjacent [Mount Vesuvius]>",
 			"[+1 Faith] <for every adjacent [Uluru]>"]
 	},
 	{
@@ -106,7 +112,9 @@
 			"[+1 Culture] <for every adjacent [Giant's Causeway]>",
 			"[+1 Culture] <for every adjacent [Mapu'a Vaea Blowholes]>",
 			"[+1 Culture] <for every adjacent [Matterhorn]>",
-			"[+1 Food] <for every adjacent [Mount Kilimanjaro]>"]
+			"[+1 Food] <for every adjacent [Mount Kilimanjaro]>",
+			"[+1 Production] <for every adjacent [Mount Kineo]>",
+			"[+1 Production] <for every adjacent [Mount Vesuvius]>"]
 	},
 	{
 		"name": "Desert",
@@ -127,6 +135,8 @@
 			"[+1 Culture] <for every adjacent [Mapu'a Vaea Blowholes]>",
 			"[+1 Culture] <for every adjacent [Matterhorn]>",
 			"[+1 Food] <for every adjacent [Mount Kilimanjaro]>",
+			"[+1 Production] <for every adjacent [Mount Kineo]>",
+			"[+1 Production] <for every adjacent [Mount Vesuvius]>",
 			"[+1 Faith] <for every adjacent [Uluru]>"]
 	},
 	{
@@ -137,7 +147,9 @@
 		"RGB": [0, 171, 169],
 		"uniques": ["Fresh water",
 					"Considered [Food] when determining start locations",
-					"Considered [Desirable] when determining start locations"],
+					"Considered [Desirable] when determining start locations",
+			"[+1 Production] <for every adjacent [Mount Kineo]>",
+			"[+1 Production] <for every adjacent [Mount Vesuvius]>"]
         "civilopediaText": [
             {"text": "Lakes provide fresh water to adjacent tiles, allowing farming where it would otherwise not be possible (similar to Rivers and Oases)."},
             {"text": "Rivers", "link":"Terrain/River"},
@@ -163,6 +175,7 @@
 			"[+1 Culture] <for every adjacent [Mapu'a Vaea Blowholes]>",
 			"[+1 Culture] <for every adjacent [Matterhorn]>",
 			"[+1 Food] <for every adjacent [Mount Kilimanjaro]>",
+			"[+1 Production] <for every adjacent [Mount Kineo]>",
 			"[+1 Culture] <for every adjacent [Zhangjiajie]>"]
 	},
 	{
@@ -184,6 +197,8 @@
 			"[+1 Culture] <for every adjacent [Giant's Causeway]>",
 			"[+1 Culture] <for every adjacent [Mapu'a Vaea Blowholes]>",
 			"[+1 Culture] <for every adjacent [Matterhorn]>",
+			"[+1 Production] <for every adjacent [Mount Kineo]>",
+			"[+1 Production] <for every adjacent [Mount Vesuvius]>",
 			"[+1 Food] <for every adjacent [Mount Kilimanjaro]>"]
 	},
 	{
@@ -202,6 +217,8 @@
 			"[+1 Culture] <for every adjacent [Mapu'a Vaea Blowholes]>",
 			"[+1 Culture] <for every adjacent [Matterhorn]>",
 			"[+1 Food] <for every adjacent [Mount Kilimanjaro]>",
+			"[+1 Production] <for every adjacent [Mount Kineo]>",
+			"[+1 Production] <for every adjacent [Mount Vesuvius]>",
 			"[+1 Culture] <for every adjacent [Zhangjiajie]>"]
 		"civilopediaText": [
 			{"text": "This was taken directly from YARM."}
@@ -1272,6 +1289,21 @@
 		"weight": 10
 	},
 	{
+		"name": "Mount Vesuvius",
+		"type": "NaturalWonder",
+		"production": 2,
+		"overrideStats": true,
+		"occursOn": ["Mountain","Volcano"],
+		"turnsInto": "Volcano",
+		"impassable": true,
+		"unbuildable": true,
+		"uniques": ["Must be adjacent to [0] [Mountain] tiles",
+			"Must be adjacent to [0] [Volcano] tiles",
+			"Occurs on latitudes from [20] to [80] percent of distance equator to pole",
+			"Occurs in groups of [1] to [1] tiles"],
+		"weight": 10
+	},
+	{
 		// These are clone wonders, they copy other wonders and don't spawn regularly. They might become their own thing at some point
 	
 		"name": "Kakadu",
@@ -1292,6 +1324,24 @@
 		"turnsInto": "Grassland",
 		"unbuildable": true,
 		"weight": 10,
+		"civilopediaText": [{"text": "This is a clone of Pantanal, it will not spawn during generation"}]
+	},
+	{
+		"name": "Valley Of Geysers",
+		"type": "NaturalWonder",
+		"science": 2,
+		"happiness": 3,
+		"occoursOn": ["Grassland","Plains","Tundra","Mountain"],
+		"uniques": ["Must be adjacent to [0] [Coast] tiles",
+			"Must be adjacent to [1] to [3] [Volcano] tiles",
+			"Must be adjacent to [3] to [6] [Elevated] tiles",
+			"Must be adjacent to [1] to [3] [Tundra] tiles",
+			"Occurs in groups of [2] to [2] tiles"],
+		"turnsInto": "Grassland",
+		"impassable": true,
+		"unbuildable": true,
+		"weight": 10,
+		"civilopediaText": [{"text": "This is a semi-clone of Old Faithful, it will not spawn during generation"}]
 	},
 	{
 		// These have no sprites, so they all have typos so they never spawn
