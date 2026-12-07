@@ -24,7 +24,8 @@
 			"[+1 Culture] <for every adjacent [Giant's Causeway]>",
 			"[+2 Science] <for every adjacent [Mariana Trench]>",
 			"[+1 Production] <for every adjacent [Mount Kineo]>",
-			"[+1 Production] <for every adjacent [Mount Vesuvius]>"]
+			"[+1 Production] <for every adjacent [Mount Vesuvius]>",
+			"[+1 Food, +1 Production] <for every adjacent [Torres Del Paine]>"]
 	},
 	{
 		"name": "Grassland",
@@ -55,7 +56,8 @@
 			"[+1 Culture] <for every adjacent [Matterhorn]>",
 			"[+1 Food] <for every adjacent [Mount Kilimanjaro]>",
 			"[+1 Production] <for every adjacent [Mount Kineo]>",
-			"[+1 Production] <for every adjacent [Mount Vesuvius]>"]
+			"[+1 Production] <for every adjacent [Mount Vesuvius]>",
+			"[+1 Food, +1 Production] <for every adjacent [Torres Del Paine]>"]
     },
 	{
 		"name": "Plains",
@@ -90,6 +92,7 @@
 			"[+1 Food] <for every adjacent [Mount Kilimanjaro]>",
 			"[+1 Production] <for every adjacent [Mount Kineo]>",
 			"[+1 Production] <for every adjacent [Mount Vesuvius]>",
+			"[+1 Food, +1 Production] <for every adjacent [Torres Del Paine]>",
 			"[+1 Faith] <for every adjacent [Uluru]>"]
 	},
 	{
@@ -114,7 +117,8 @@
 			"[+1 Culture] <for every adjacent [Matterhorn]>",
 			"[+1 Food] <for every adjacent [Mount Kilimanjaro]>",
 			"[+1 Production] <for every adjacent [Mount Kineo]>",
-			"[+1 Production] <for every adjacent [Mount Vesuvius]>"]
+			"[+1 Production] <for every adjacent [Mount Vesuvius]>",
+			"[+1 Food, +1 Production] <for every adjacent [Torres Del Paine]>"]
 	},
 	{
 		"name": "Desert",
@@ -137,6 +141,7 @@
 			"[+1 Food] <for every adjacent [Mount Kilimanjaro]>",
 			"[+1 Production] <for every adjacent [Mount Kineo]>",
 			"[+1 Production] <for every adjacent [Mount Vesuvius]>",
+			"[+1 Food, +1 Production] <for every adjacent [Torres Del Paine]>",
 			"[+1 Faith] <for every adjacent [Uluru]>"]
 	},
 	{
@@ -149,7 +154,8 @@
 					"Considered [Food] when determining start locations",
 					"Considered [Desirable] when determining start locations",
 			"[+1 Production] <for every adjacent [Mount Kineo]>",
-			"[+1 Production] <for every adjacent [Mount Vesuvius]>"]
+			"[+1 Production] <for every adjacent [Mount Vesuvius]>",
+			"[+1 Food, +1 Production] <for every adjacent [Torres Del Paine]>"]
         "civilopediaText": [
             {"text": "Lakes provide fresh water to adjacent tiles, allowing farming where it would otherwise not be possible (similar to Rivers and Oases)."},
             {"text": "Rivers", "link":"Terrain/River"},
@@ -176,6 +182,7 @@
 			"[+1 Culture] <for every adjacent [Matterhorn]>",
 			"[+1 Food] <for every adjacent [Mount Kilimanjaro]>",
 			"[+1 Production] <for every adjacent [Mount Kineo]>",
+			"[+1 Food, +1 Production] <for every adjacent [Torres Del Paine]>",
 			"[+1 Culture] <for every adjacent [Zhangjiajie]>"]
 	},
 	{
@@ -197,9 +204,10 @@
 			"[+1 Culture] <for every adjacent [Giant's Causeway]>",
 			"[+1 Culture] <for every adjacent [Mapu'a Vaea Blowholes]>",
 			"[+1 Culture] <for every adjacent [Matterhorn]>",
+			"[+1 Food] <for every adjacent [Mount Kilimanjaro]>",
 			"[+1 Production] <for every adjacent [Mount Kineo]>",
 			"[+1 Production] <for every adjacent [Mount Vesuvius]>",
-			"[+1 Food] <for every adjacent [Mount Kilimanjaro]>"]
+			"[+1 Food, +1 Production] <for every adjacent [Torres Del Paine]>"]
 	},
 	{
 		"name": "Volcano",
@@ -219,6 +227,7 @@
 			"[+1 Food] <for every adjacent [Mount Kilimanjaro]>",
 			"[+1 Production] <for every adjacent [Mount Kineo]>",
 			"[+1 Production] <for every adjacent [Mount Vesuvius]>",
+			"[+1 Food, +1 Production] <for every adjacent [Torres Del Paine]>",
 			"[+1 Culture] <for every adjacent [Zhangjiajie]>"]
 		"civilopediaText": [
 			{"text": "This was taken directly from YARM."}
@@ -1304,6 +1313,21 @@
 		"weight": 10
 	},
 	{
+		"name": "Torres del Paine",
+		"type": "NaturalWonder",
+		"occursOn": ["Mountain"],
+		"food": 1,
+		"production": 1,
+		"overrideStats": true,
+		"uniques": ["Must be adjacent to [1] to [4] [Tundra] tiles",
+			"Must be adjacent to [4] to [6] [Elevated] tiles",
+			"Occurs in groups of [2] to [2] tiles"],
+		"turnsInto": "Mountain",
+		"impassable": true,
+		"unbuildable": true,
+		"weight": 10
+	},
+	{
 		// These are clone wonders, they copy other wonders and don't spawn regularly. They might become their own thing at some point
 	
 		"name": "Kakadu",
@@ -1361,7 +1385,7 @@
 		"type": "NaturalWonder",
 		"overrideStats": true,
 		"occoursOn": ["Grassland"],
-		"uniques": [""],
+		"uniques": ["Occurs in groups of [2] to [5] tiles"],
 		"turnsInto": "Mountain",
 		"impassable": true,
 		"unbuildable": true,
@@ -1370,17 +1394,6 @@
 			{"text": "The Mountains of the Moon (Latin: Montes Lunae; Arabic: جبال القمر, Jibālu al-Qamar or Jibbel el Kumri) are a legendary mountain or mountain range in east Africa at the source of the Nile River."},
 			{"text": "Various identifications have been made in modern times, the Rwenzori Mountains of Uganda and the Democratic Republic of the Congo being the most celebrated."}
 		]
-	},
-	{
-		"name": "Torres Del Paine",
-		"type": "NaturalWonder",
-		"overrideStats": true,
-		"occoursOn": ["Mountain"],
-		"uniques": [""],
-		"turnsInto": "Mountain",
-		"impassable": true,
-		"unbuildable": true,
-		"weight": 10
 	},
 	{
 		"name": "Mount Athos",
