@@ -285,7 +285,7 @@ TileSets/FantasyHex/Tiles/Pamukkale
   index: -1
 TileSets/FantasyHex/Tiles/Kakadu
   rotate: false
-  xy: 244, 4
+  xy: 4, 164
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
