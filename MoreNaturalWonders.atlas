@@ -311,3 +311,10 @@ TileSets/FantasyHex/Tiles/Valley Of Geysers
   orig: 32, 32
   offset: 0, 0
   index: -1
+TileSets/FantasyHex/Tiles/Torres Del Paine
+  rotate: false
+  xy: 164, 164
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
