@@ -1106,7 +1106,7 @@
 			"Must be adjacent to [0] [Desert] tiles",
 			"Must be adjacent to [0] [Tundra] tiles",
 			"Occurs on latitudes from [10] to [60] percent of distance equator to pole",
-			"Occurs in groups of [1] to [2] tiles"],
+			"Occurs in groups of [2] to [2] tiles"],
 		"turnsInto": "Grassland",
 		"unbuildable": true,
 		"weight": 10,
@@ -1366,6 +1366,27 @@
 		"unbuildable": true,
 		"weight": 10,
 		"civilopediaText": [{"text": "This is a semi-clone of Old Faithful, it will not spawn during generation"}]
+	},
+	{
+		"name": "Hawizeh Marshes",
+		"type": "NaturalWonder",
+		"food": 2,
+		"gold": 2,
+		"culture": 2,
+		"movementCost": 3,
+		"defenceBonus": -0.15,
+		"overrideStats": true,
+		"occursOn": ["Grassland"],
+		"uniques": ["Fresh water",
+			"Must be adjacent to [0] to [2] [Grassland] tiles",
+			"Must be adjacent to [2] to [4] [Desert] tiles",
+			"Must be adjacent to [0] [Tundra] tiles",
+			"Occurs on latitudes from [10] to [60] percent of distance equator to pole",
+			"Occurs in groups of [2] to [2] tiles"],
+		"turnsInto": "Grassland",
+		"unbuildable": true,
+		"weight": 10,
+		"civilopediaText": [{"text": "This is a semi-clone of The Everglades, it will not spawn during generation"}]
 	},
 	{
 		// These have no sprites, so they all have typos so they never spawn
