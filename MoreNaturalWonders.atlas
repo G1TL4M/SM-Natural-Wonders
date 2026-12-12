@@ -318,3 +318,10 @@ TileSets/FantasyHex/Tiles/Torres Del Paine
   orig: 32, 32
   offset: 0, 0
   index: -1
+TileSets/FantasyHex/Tiles/Hawizeh Marshes
+  rotate: false
+  xy: 204, 164
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
